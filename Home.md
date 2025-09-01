@@ -138,6 +138,148 @@ La sesión final de rendición de cuentas es un momento crucial para reconocer l
 
 * Juan David Ruiz Wanumen
 
+@startuml
+!theme plain
+
+' === ENUMERATIONS ===
+enum Ocasión {
+    CUMPLEAÑOS
+    NAVIDAD
+    MATRIMONIO
+    BABY_SHOWER
+    ANIVERSARIO
+}
+
+enum Prioridad {
+    DESEADO
+    NICE_TO_HAVE
+    ESENCIAL
+}
+
+enum EstadoRegalo {
+    LIBRE
+    COMPRADO
+}
+
+' === CLASSES ===
+abstract class Persona {
+    <<abstract>>
+    # email: String
+    # nombre: String
+    # fechaNacimiento: Date
+}
+
+class Usuario {
+    - id: Long
+    - fechaRegistro: Date
+    + crearLista()
+    + crearCelebración()
+    + invitarUsuario()
+    + comentarTienda()
+}
+
+class Invitado {
+    - confirmado: Boolean
+    + confirmarAsistencia()
+    + verListaRegalos()
+    + marcarRegaloComprado()
+}
+
+class ListaRegalos {
+    - id: Long
+    - foto: String
+    - color: String
+    - nombre: String
+    - ocasión: Ocasión
+    - moneda: String
+    - fecha: Date
+    - descripción: String
+    + agregarRegalo()
+    + eliminarRegalo()
+    + filtrarRegalos()
+}
+
+class Regalo {
+    - id: Long
+    - foto: String
+    - descripción: String
+    - linkCompra: String
+    - precioEstimado: Double
+    - prioridad: Prioridad
+    - estado: EstadoRegalo
+    + marcarComoComprado()
+}
+
+class Celebración {
+    - id: Long
+    - nombre: String
+    - foto: String
+    - color: String
+    - descripción: String
+    - lugar: String
+    - fecha: Date
+    + calcularCantidadInvitados()
+    + enviarInvitaciones()
+}
+
+class Tienda {
+    - id: Long
+    - nombre: String
+    - link: String
+    - foto: String
+    - descripción: String
+    - esAsociada: Boolean
+    + agregarUbicación()
+    + obtenerComentarios()
+    + calcularRatingPromedio()
+}
+
+class Ubicación {
+    - id: Long
+    - dirección: String
+    - ciudad: String
+    - país: String
+    - coordenadas: String
+}
+
+class Comentario {
+    - id: Long
+    - texto: String
+    - calificación: Integer
+    - foto: String
+    - fecha: Date
+}
+
+' === RELACIONES DE ENUMERACIONES ===
+ListaRegalos ..> Ocasión : utiliza
+Regalo ..> Prioridad : utiliza
+Regalo ..> EstadoRegalo : utiliza
+
+' === RELACIONES PRINCIPALES ===
+Usuario --|> Persona
+Invitado --|> Persona
+
+Usuario "1" --o{ "n" ListaRegalos : crea
+Usuario "1" --o{ "n" Celebración : crea
+Usuario "1" --o{ "n" Comentario : escribe
+
+Celebración "1" --o{ "n" Invitado : tiene
+Celebración "1" --|| "1" ListaRegalos : asociada_a
+
+ListaRegalos "1" --o{ "n" Regalo : contiene
+
+Regalo "n" --o{ "0..1" Tienda : sugiere
+Tienda "1" --o{ "n" Ubicación : tiene
+Tienda "1" --o{ "n" Comentario : recibe
+
+Invitado "n" --o{ "n" Regalo : compra
+Note right of Invitado::compra
+    Relación para marcar regalos
+    como comprados (anónimo)
+end note
+
+@enduml
+
 * Daniel Juan Gomez Gutierrez
 
 ![Modelo individual](https://github.com/user-attachments/assets/ceadd8d5-2370-4a1b-972d-b36efe4adf43)

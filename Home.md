@@ -132,6 +132,8 @@ La sesión final de rendición de cuentas es un momento crucial para reconocer l
 
 * Luis Fernando Lopez Pardo
 
+![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_luis.jpg)
+
 * Juan David Ruiz Wanumen
 
 * Daniel Juan Gomez Guiterrez
@@ -177,4 +179,26 @@ _**Asociaciones**_
 * _Tienda tiene Comentario (0..1)_: Una tienda puede tener cero o un comentario asociado.
 
 * _Comentario escritoPor Usuario (1)_: Cada comentario es registrado por un usuario específico.
+
+### Preguntas al Cliente
+
+* ¿El modelo contempla que un regalo pueda estar en varias listas de diferentes usuarios o eventos, o cada regalo es único por lista?
+
+* ¿Los comentarios sobre tiendas pueden ser múltiples por tienda y usuario, o sólo hay uno por tienda?
+
+* ¿La asociación de "ListaRegalos" con "Celebración" se refiere únicamente a sugerencias de regalos para eventos, o hay una integración funcional (por ejemplo, envío automático de sugerencias)?
+
+* ¿Qué rango de estados contempla el atributo "estado" de Regalo? ¿Ejemplo: comprado, pendiente, reservado?
+
+* ¿La tienda siempre debe estar asociada a un regalo, o podrían existir tiendas independientes en el sistema?
+
+* ¿El sistema debe contemplar usuarios con distintos roles (por ejemplo: invitado/creador) o será siempre el mismo tipo de usuario?
+
+* ¿La calificación en los comentarios tiene un rango específico (por ejemplo: 1 a 5 estrellas)?
+
+* ¿Se requiere registrar la historial de modificaciones dentro de las listas, regalos o celebraciones?
+
+* ¿La ubicación de la tienda permite varias sedes/física y digital, o sólo un dato por tienda?
+
+* ¿La fecha de nacimiento del usuario tiene alguna función especial (por ejemplo, activar sugerencias automáticas de regalos en cumpleaños)?
 

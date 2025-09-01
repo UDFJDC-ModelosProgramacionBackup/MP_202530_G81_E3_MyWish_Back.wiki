@@ -134,7 +134,7 @@ La sesión final de rendición de cuentas es un momento crucial para reconocer l
 
 * Luis Fernando Lopez Pardo
 
-![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_luis.jpg)
+![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/diagramaIndividual%20-%20Lopez%20Pardo%20Luis%20Fernando.jpg)
 
 * Juan David Ruiz Wanumen
 

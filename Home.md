@@ -150,6 +150,10 @@ La sesión final de rendición de cuentas es un momento crucial para reconocer l
 
 ![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_parejas.jpg)
 
+* Juan David Ruiz Wanumen y Luis Fernando Lopez Pardo
+
+<img width="975" height="1658" alt="UML parejas" src="https://github.com/user-attachments/assets/ec76a3b7-1d78-4a8b-8dfb-bb64192508c2" />
+
 ## Modelo Consolidado
 
 ![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_consolidado.jpg)

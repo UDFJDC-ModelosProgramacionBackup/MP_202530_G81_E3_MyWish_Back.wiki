@@ -130,6 +130,8 @@ La sesión final de rendición de cuentas es un momento crucial para reconocer l
 
 * Santiago Alejandro Guada Bohorques
 
+![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_santiago.jpg)
+
 * Luis Fernando Lopez Pardo
 
 ![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_luis.jpg)

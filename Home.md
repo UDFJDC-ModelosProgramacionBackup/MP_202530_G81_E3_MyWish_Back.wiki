@@ -7,7 +7,7 @@ Fullstack Force
 ## Integrantes
 
 * Sara Sofia Castro Quiroga
-* Santiago alejandro Guada Bohorques
+* Santiago Alejandro Guada Bohorques
 * Luis Fernando Lopez Pardo
 * Juan David Ruiz Wanumen
 * Daniel Juan Gomez Guiterrez
@@ -122,5 +122,59 @@ La sesión final de rendición de cuentas es un momento crucial para reconocer l
   - Evaluar el cumplimiento de estas reglas grupales
 - *Transparencia y honestidad*: Cada miembro debe ser honesto sobre su participación real en el proyecto, reconociendo tanto sus éxitos como sus limitaciones
 
-![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/3840x2160-4k-Fondo-de-Pantalla-Oscuro-scaled.jpg)
+## Modelos Conceptuales Individuales
+
+* Sara Sofia Castro Quiroga
+
+![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_sofia.jpg)
+
+* Santiago Alejandro Guada Bohorques
+
+* Luis Fernando Lopez Pardo
+
+* Juan David Ruiz Wanumen
+
+* Daniel Juan Gomez Guiterrez
+
+## Modelos Conceptuales de a Parejas o Tríos
+
+* Sara Sofia Castro Quiroga y Santiago Alejandro Guada Bohorques
+
+![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_parejas.jpg)
+
+## Modelo Consolidado
+
+![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_consolidado.jpg)
+
+### Glosario de Términos
+
+***Clases***
+
+* _Usuario_: Representa a la persona que utiliza el sistema. Contiene datos personales como correo, nombre y fecha de nacimiento.
+
+* _ListaRegalos_: Agrupa un conjunto de regalos, pensada para una ocasión específica. Incluye foto, color, nombre, ocasión, moneda, fecha y descripción.
+
+* _Regalo_: Cada elemento que puede formar parte de una lista. Contiene foto, descripción, link de compra, precio estimado, prioridad, estado y tienda sugerida.
+
+* _Celebración_: Evento especial relacionado al usuario, como cumpleaños o aniversarios. Incluye nombre, foto, color, descripción, lugar, cantidad de invitados y fecha.
+
+* _Tienda_: Lugar físico o digital donde se pueden comprar regalos. Incluye link, nombre, ubicaciones, foto, descripción y comentarios.
+
+* _Comentario_: Observaciones sobre tiendas, hechas por usuarios. Incluye texto, calificación y foto.
+
+_**Asociaciones**_
+
+* _Usuario crea ListaRegalos (0..*)_: Un usuario puede crear varias listas de regalos.
+
+* _Usuario crea Celebración (0..*)_: Un usuario puede crear varias celebraciones.
+
+* _ListaRegalos contiene Regalo (*)_: Cada lista puede tener múltiples regalos asociados.
+
+* _ListaRegalos asociadas a Celebración (0..*):_ Una lista puede estar asociada a varias celebraciones (por ejemplo, regalos sugeridos para eventos especiales).
+
+* _Regalo tiene Tienda (1)_: Cada regalo está vinculado a una tienda específica.
+
+* _Tienda tiene Comentario (0..1)_: Una tienda puede tener cero o un comentario asociado.
+
+* _Comentario escritoPor Usuario (1)_: Cada comentario es registrado por un usuario específico.
 

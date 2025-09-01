@@ -138,7 +138,9 @@ La sesión final de rendición de cuentas es un momento crucial para reconocer l
 
 * Juan David Ruiz Wanumen
 
-* Daniel Juan Gomez Guiterrez
+* Daniel Juan Gomez Gutierrez
+
+![Modelo individual](https://github.com/user-attachments/assets/ceadd8d5-2370-4a1b-972d-b36efe4adf43)
 
 ## Modelos Conceptuales de a Parejas o Tríos
 

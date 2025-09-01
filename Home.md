@@ -10,7 +10,7 @@ Fullstack Force
 * Santiago Alejandro Guada Bohorques
 * Luis Fernando Lopez Pardo
 * Juan David Ruiz Wanumen
-* Daniel Juan Gomez Guiterrez
+* Daniel Juan Gomez Gutierrez
 
 ## Nombre del Líder
 

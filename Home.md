@@ -1,4 +1,4 @@
-# Wiki Equipo 3
+![alt](url)# Wiki Equipo 3
 
 ## Nombre del Equipo
 
@@ -122,5 +122,5 @@ La sesión final de rendición de cuentas es un momento crucial para reconocer l
   - Evaluar el cumplimiento de estas reglas grupales
 - *Transparencia y honestidad*: Cada miembro debe ser honesto sobre su participación real en el proyecto, reconociendo tanto sus éxitos como sus limitaciones
 
-
+![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/3840x2160-4k-Fondo-de-Pantalla-Oscuro-scaled.jpg)
 

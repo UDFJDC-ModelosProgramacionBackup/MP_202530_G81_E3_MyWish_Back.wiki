@@ -1,4 +1,4 @@
-![alt](url)# Wiki Equipo 3
+# Wiki Equipo 3
 
 ## Nombre del Equipo
 

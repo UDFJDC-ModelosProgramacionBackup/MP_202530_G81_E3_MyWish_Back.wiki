@@ -1,7 +1,7 @@
 # Reglas de Negocio
 
 
-# Reglas de negocio - ListaRegalosEntity
+## Reglas de negocio - ListaRegalosEntity
 
 | Entidad/asociación                        | Método  | Regla                                                                                     | Responsable               |
 |-------------------------------------------|---------|-------------------------------------------------------------------------------------------|---------------------------|
@@ -14,7 +14,7 @@
 | CelebracionEntity - Organizador (ManyToOne) | Create  | No se puede crear una celebración sin organizador                                       | Luis Fernando Lopez Pardo   |
 | UsuarioEntity<-CelebracionEntity (ManyToMany) | Create  | Un invitado no puede ser el mismo usuario que el organizador                            | Luis Fernando Lopez Pardo   |
 | UsuarioEntity<-CelebracionEntity (ManyToMany)   | Update  | No se pueden duplicar invitados en una misma celebración                                | Luis Fernando Lopez Pardo   |
-# Reglas de negocio - ListaRegalosEntity
+## Reglas de negocio - ListaRegalosEntity
 
 | Entidad/asociación                        | Método  | Regla                                                                                     | Responsable               |
 |-------------------------------------------|---------|-------------------------------------------------------------------------------------------|---------------------------|
@@ -32,12 +32,25 @@
 | UsuarioEntity<-ListaRegalosEntity (ManyToMany) | Create | Un invitado no puede ser el mismo usuario que el creador de la lista                      | Luis Fernando Lopez Pardo |
 | UsuarioEntity<-ListaRegalosEntity (ManyToMany) | Update | No se pueden duplicar invitados en una misma lista de regalos                             | Luis Fernando Lopez Pardo |
 
+## Reglas de negocio - MensajeInvitacionEntity
 
+| Entidad/asociación                          | Método  | Regla                                                                                     | Responsable               |
+|---------------------------------------------|---------|-------------------------------------------------------------------------------------------|---------------------------|
+| MensajeInvitacionEntity                     | Create  | No se puede crear un mensaje de invitación sin contenido                                  | Luis Fernando Lopez Pardo |
+| MensajeInvitacionEntity                     | Create  | La fecha de envío del mensaje no puede ser posterior a la fecha actual                    | Luis Fernando Lopez Pardo |
+| MensajeInvitacionEntity                     | Update  | No se puede modificar la fecha de envío de un mensaje ya enviado                          | Luis Fernando Lopez Pardo |
+| MensajeInvitacionEntity                     | Delete  | No se puede eliminar un mensaje si la celebración aún está activa                         | Luis Fernando Lopez Pardo |
+| MensajeInvitacionEntity - Celebracion (ManyToOne) | Create  | Todo mensaje de invitación debe estar asociado a una celebración válida                   | Luis Fernando Lopez Pardo |
+| MensajeInvitacionEntity - Celebracion (ManyToOne) | Delete  | No se pueden dejar mensajes de invitación huérfanos al eliminar la celebración            | Luis Fernando Lopez Pardo |
 
-| MensajeInvitacionEntity       | Create  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
-| MensajeInvitacionEntity       | Delete  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
-| MensajeInvitacionEntity       | Update  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
-| ListaRegalos-Usuario       | Create  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
-| UserEntity          | Create  | No se puede crear un usuario sin correo electrónico válido   | [Nombre integrante] |
-| UserEntity          | Update  | No se puede actualizar el rol de usuario a “admin” directamente | [Nombre integrante] |
+## Reglas de negocio - por definir
+
+| Entidad/asociación                          | Método  | Regla                                                                                     | Responsable               |
+|---------------------------------------------|---------|-------------------------------------------------------------------------------------------|---------------------------|
+| LoanAssociation       | Create  | No se puede eliminar un autor si tiene al menos un libro     | [Nombre integrante]  |
+| LoanAssociation       | Delete  | No se puede eliminar un autor si tiene al menos un libro     | [Nombre integrante]  |
+| LoanAssociation       | Update  | No se puede eliminar un autor si tiene al menos un libro     | [Nombre integrante]  |
+| LoanAssociation      | Create  | No se puede eliminar un autor si tiene al menos un libro     | [Nombre integrante]  |
+| LoanAssociation          | Create  | No se puede crear un usuario sin correo electrónico válido   | [Nombre integrante] |
+| LoanAssociation          | Update  | No se puede actualizar el rol de usuario a “admin” directamente | [Nombre integrante] |
 | LoanAssociation     | Create  | No se puede crear un préstamo si el usuario tiene deudas     | [Nombre integrante] |

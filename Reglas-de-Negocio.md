@@ -5,9 +5,7 @@
 |-------------------------|---------|-----------------------------------------------------------------------------------------|-----------------------------|
 | CelebracionEntity       | Create  | No se puede crear una celebración sin nombre                                            | Luis Fernando Lopez Pardo   |
 | CelebracionEntity       | Create  | La fecha de la celebración no puede ser anterior a la fecha actual                      | Luis Fernando Lopez Pardo   |
-| CelebracionEntity       | Create  | La cantidad de invitados debe ser mayor a 0                                             | Luis Fernando Lopez Pardo   |
 | CelebracionEntity       | Update  | No se puede cambiar el organizador una vez creada la celebración                        | Luis Fernando Lopez Pardo   |
-| CelebracionEntity       | Delete  | No se puede eliminar una celebración pasada                                             | Luis Fernando Lopez Pardo   |
 | CelebracionEntity       | Delete  | Al eliminar la celebración se deben eliminar/inactivar los mensajes de invitación       | Luis Fernando Lopez Pardo   |
 | Organizador (ManyToOne) | Create  | No se puede crear una celebración sin organizador                                       | Luis Fernando Lopez Pardo   |
 | Invitados (ManyToMany)  | Create  | Un invitado no puede ser el mismo usuario que el organizador                            | Luis Fernando Lopez Pardo   |

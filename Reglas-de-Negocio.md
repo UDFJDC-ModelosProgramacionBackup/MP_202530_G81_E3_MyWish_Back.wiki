@@ -70,6 +70,56 @@
 | ComentarioEntity | Update | No se puede actualizar un comentario con texto vacío o calificación inválida (fuera de rango) | Daniel J Gomez |
 | ComentarioEntity | Delete | No se pueden eliminar comentarios que estén en uso en reportes de calificación | Daniel J Gomez |
 
+## Reglas de negocio - UsuarioEntity
+
+| Entidad/Asociación | Método  | Regla | Responsable |
+|---------------------|---------|-------|-------------|
+| **UsuarioEntity** | Create | No se puede crear un usuario con correo nulo o vacío. | Sara Sofía Castro |
+| UsuarioEntity | Create | El correo debe ser único en el sistema. | Sara Sofía Castro |
+| UsuarioEntity | Create | La fecha de nacimiento no puede ser futura. | Sara Sofía Castro |
+| UsuarioEntity | Update | Solo se puede actualizar el correo, no el nombre ni la fecha de nacimiento. | Sara Sofía Castro |
+| UsuarioEntity | Delete | No se puede eliminar un usuario con listas creadas activas. | Sara Sofía Castro |
+| UsuarioEntity | Delete | No se puede eliminar un usuario con celebraciones organizadas pendientes. | Sara Sofía Castro |
+| UsuarioEntity | Delete | Al eliminar un usuario se eliminan en cascada sus comentarios. | Sara Sofía Castro |
+| **Usuario ↔ ListaRegalos (ManyToMany)** | Create | No se puede invitar al creador de la lista como invitado. | Sara Sofía Castro |
+| Usuario ↔ ListaRegalos (ManyToMany) | Create | No se puede agregar un mismo usuario dos veces como invitado. | Sara Sofía Castro |
+| Usuario ↔ ListaRegalos (ManyToMany) | Update | Se pueden reemplazar invitados, pero sin duplicados. | Sara Sofía Castro |
+| Usuario ↔ ListaRegalos (ManyToMany) | Delete | Se puede remover un invitado de la lista si la relación existe. | Sara Sofía Castro |
+| **Usuario ↔ Celebracion (ManyToMany)** | Create | No se puede invitar al organizador como invitado. | Sara Sofía Castro |
+| Usuario ↔ Celebracion (ManyToMany) | Create | No se puede duplicar un usuario invitado en la misma celebración. | Sara Sofía Castro |
+| Usuario ↔ Celebracion (ManyToMany) | Update | Se pueden actualizar invitados sin duplicados. | Sara Sofía Castro |
+| Usuario ↔ Celebracion (ManyToMany) | Delete | Se puede remover un invitado, pero nunca al organizador. | Sara Sofía Castro |
+
+## Reglas de negocio - FiltroRegaloEntity
+
+| Entidad/Asociación | Método  | Regla | Responsable |
+|---------------------|---------|-------|-------------|
+| **FiltroRegaloEntity** | Create | El criterio y el valor no pueden ser nulos ni vacíos. | Sara Sofía Castro |
+| FiltroRegaloEntity | Create | No se pueden duplicar filtros con el mismo criterio y valor en una misma lista de regalos. | Sara Sofía Castro |
+| FiltroRegaloEntity | Update | Se puede modificar el valor, pero no dejarlo vacío. | Sara Sofía Castro |
+| FiltroRegaloEntity | Update | No se puede actualizar un filtro si al hacerlo genera un criterio con el mismo valor que ya existe en la misma lista de regalos (evitar duplicados). | Sara Sofía Castro |
+| FiltroRegaloEntity | Delete | Se puede eliminar un filtro si pertenece a una lista existente. | Sara Sofía Castro |
+| FiltroRegaloEntity ↔ ListaRegalosEntity (ManyToOne) | Create | No se puede crear un filtro si no está asociado a una lista de regalos existente. | Sara Sofía Castro |
+| FiltroRegaloEntity ↔ ListaRegalosEntity (ManyToOne) | Create | No pueden existir filtros duplicados (mismo criterio y valor) dentro de una misma lista de regalos. | Sara Sofía Castro |
+| FiltroRegaloEntity ↔ ListaRegalosEntity (ManyToOne) | Update | Un filtro puede cambiar su valor, pero no puede romper la unicidad dentro de la lista (criterio + valor). | Sara Sofía Castro |
+| FiltroRegaloEntity ↔ ListaRegalosEntity (ManyToOne) | Delete | Al eliminar una lista de regalos, deben eliminarse en cascada todos sus filtros asociados. | Sara Sofía Castro |
+
+## Reglas de negocio - CatalogoTiendasEntity
+
+| Entidad/Asociación | Método  | Regla | Responsable |
+|---------------------|---------|-------|-------------|
+| **CatalogoTiendasEntity** | Create | El nombre del catálogo debe ser único. | Sara Sofía Castro |
+| CatalogoTiendasEntity | Create | La descripción no puede ser nula o vacía. | Sara Sofía Castro |
+| CatalogoTiendasEntity | Update | El nombre no puede duplicar otro catálogo existente. | Sara Sofía Castro |
+| CatalogoTiendasEntity | Update | No se puede dejar vacía la lista de tiendas si ya tenía elementos. | Sara Sofía Castro |
+| CatalogoTiendasEntity | Delete | No se puede eliminar un catálogo si tiene tiendas asociadas. | Sara Sofía Castro |
+| CatalogoTiendasEntity | Delete | Al eliminar una tienda, debe borrarse también de la lista del catálogo. | Sara Sofía Castro |
+| **CatalogoTiendas ↔ Tienda (OneToMany)** | Create | Una tienda no puede pertenecer a más de un catálogo. | Sara Sofía Castro |
+| CatalogoTiendas ↔ Tienda (OneToMany) | Create | No se puede agregar una tienda duplicada dentro del mismo catálogo. | Sara Sofía Castro |
+| CatalogoTiendas ↔ Tienda (OneToMany) | Update | Se pueden modificar tiendas, pero garantizando nombres únicos. | Sara Sofía Castro |
+| CatalogoTiendas ↔ Tienda (OneToMany) | Delete | No se puede eliminar un catálogo si tiene tiendas asociadas. | Sara Sofía Castro |
+
+
 
 ## Reglas de negocio - por definir
 
@@ -82,3 +132,6 @@
 | LoanAssociation          | Create  | No se puede crear un usuario sin correo electrónico válido   | [Nombre integrante] |
 | LoanAssociation          | Update  | No se puede actualizar el rol de usuario a “admin” directamente | [Nombre integrante] |
 | LoanAssociation     | Create  | No se puede crear un préstamo si el usuario tiene deudas     | [Nombre integrante] |
+
+
+

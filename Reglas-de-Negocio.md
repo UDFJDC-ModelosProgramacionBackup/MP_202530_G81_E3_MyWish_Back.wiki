@@ -20,13 +20,7 @@
 | ListaRegalosEntity                        | Create  | La fecha de la lista de regalos no puede ser anterior a la fecha actual                   | Luis Fernando Lopez Pardo |
 | ListaRegalosEntity                        | Update  | No se puede cambiar el creador de la lista de regalos una vez creada                      | Luis Fernando Lopez Pardo |
 | ListaRegalosEntity                        | Delete  | Al eliminar la lista de regalos se deben eliminar también los regalos asociados           | Luis Fernando Lopez Pardo |
-| ListaRegalosEntity - Regalos (OneToMany)  | Delete  | No se pueden dejar regalos huérfanos al eliminar la lista de regalos                      | Luis Fernando Lopez Pardo |
-| ListaRegalosEntity - Celebracion (OneToOne)| Create | Una lista de regalos solo puede estar asociada a una única celebración                    | Luis Fernando Lopez Pardo |
-| ListaRegalosEntity - Creador (ManyToOne)  | Create  | No se puede crear una lista de regalos sin un creador válido                              | Luis Fernando Lopez Pardo |
-| ListaRegalosEntity - Foto (OneToOne)      | Create  | Cada lista de regalos puede tener máximo una foto asociada                                | Luis Fernando Lopez Pardo |
-| ListaRegalosEntity - FiltrosRegalos (OneToMany) | Delete | No se pueden dejar filtros de regalo huérfanos al eliminar la lista                       | Luis Fernando Lopez Pardo |
-| ListaRegalosEntity - Moneda (ManyToOne)   | Create  | La lista de regalos debe estar asociada a una moneda válida                               | Luis Fernando Lopez Pardo |
-| ListaRegalosEntity - Ocasion (ManyToOne)  | Create  | La lista de regalos debe estar asociada a una ocasión válida                              | Luis Fernando Lopez Pardo |
+| ListaRegalosEntity | Update | Una lista de regalos solo puede estar asociada a una única celebración                    | Luis Fernando Lopez Pardo |
 | UsuarioEntity<-ListaRegalosEntity (ManyToMany) | Create | Un invitado no puede ser el mismo usuario que el creador de la lista                      | Luis Fernando Lopez Pardo |
 | UsuarioEntity<-ListaRegalosEntity (ManyToMany) | Update | No se pueden duplicar invitados en una misma lista de regalos                             | Luis Fernando Lopez Pardo |
 

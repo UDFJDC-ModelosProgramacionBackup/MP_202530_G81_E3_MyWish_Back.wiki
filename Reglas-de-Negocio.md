@@ -1,8 +1,5 @@
 # Reglas de Negocio
 
-| Entidad/asociación | Método  | Regla                                                        | Responsable        |
-|---------------------|---------|--------------------------------------------------------------|--------------------|
-# Reglas de negocio - CelebracionEntity
 
 | Entidad/asociación     | Método  | Regla                                                                                   | Responsable                 |
 |-------------------------|---------|-----------------------------------------------------------------------------------------|-----------------------------|
@@ -17,7 +14,6 @@
 | Invitados (ManyToMany)  | Update  | No se pueden duplicar invitados en una misma celebración                                | Luis Fernando Lopez Pardo   |
 | ListaRegalos (OneToOne) | Create  | Cada celebración puede tener máximo una lista de regalos                                | Luis Fernando Lopez Pardo   |
 | MensajesInvitacion (1:N)| Delete  | No se pueden dejar mensajes de invitación huérfanos al eliminar la celebración          | Luis Fernando Lopez Pardo   |
-
 | ListaRegalosEntity       | Create  | No se puede eliminar un libro si está prestado               | Luis Fernando Lopez Pardo  |
 | ListaRegalosEntity       | Delete  | No se puede eliminar un libro si está prestado               | Luis Fernando Lopez Pardo  |
 | ListaRegalosEntity       | Update  | No se puede eliminar un libro si está prestado               | Luis Fernando Lopez Pardo  |

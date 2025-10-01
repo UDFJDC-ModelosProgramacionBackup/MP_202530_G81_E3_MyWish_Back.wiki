@@ -11,6 +11,7 @@
 | MensajeInvitacionEntity       | Create  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
 | MensajeInvitacionEntity       | Delete  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
 | MensajeInvitacionEntity       | Update  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
+| ListaRegalos-Usuario       | Create  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
 | UserEntity          | Create  | No se puede crear un usuario sin correo electrónico válido   | [Nombre integrante] |
 | UserEntity          | Update  | No se puede actualizar el rol de usuario a “admin” directamente | [Nombre integrante] |
 | LoanAssociation     | Create  | No se puede crear un préstamo si el usuario tiene deudas     | [Nombre integrante] |

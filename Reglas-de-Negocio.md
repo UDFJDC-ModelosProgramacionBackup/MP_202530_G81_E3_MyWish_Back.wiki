@@ -1,8 +1,10 @@
 # Reglas de Negocio
 
 
-| Entidad/asociación     | Método  | Regla                                                                                   | Responsable                 |
-|-------------------------|---------|-----------------------------------------------------------------------------------------|-----------------------------|
+# Reglas de negocio - ListaRegalosEntity
+
+| Entidad/asociación                        | Método  | Regla                                                                                     | Responsable               |
+|-------------------------------------------|---------|-------------------------------------------------------------------------------------------|---------------------------|
 | CelebracionEntity       | Create  | No se puede crear una celebración sin nombre                                            | Luis Fernando Lopez Pardo   |
 | CelebracionEntity       | Create  | La fecha de la celebración no puede ser anterior a la fecha actual                      | Luis Fernando Lopez Pardo   |
 | CelebracionEntity       | Update  | No se puede cambiar el organizador una vez creada la celebración                        | Luis Fernando Lopez Pardo   |
@@ -29,6 +31,9 @@
 | ListaRegalosEntity - Ocasion (ManyToOne)  | Create  | La lista de regalos debe estar asociada a una ocasión válida                              | Luis Fernando Lopez Pardo |
 | UsuarioEntity<-ListaRegalosEntity (ManyToMany) | Create | Un invitado no puede ser el mismo usuario que el creador de la lista                      | Luis Fernando Lopez Pardo |
 | UsuarioEntity<-ListaRegalosEntity (ManyToMany) | Update | No se pueden duplicar invitados en una misma lista de regalos                             | Luis Fernando Lopez Pardo |
+
+
+
 | MensajeInvitacionEntity       | Create  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
 | MensajeInvitacionEntity       | Delete  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |
 | MensajeInvitacionEntity       | Update  | No se puede eliminar un autor si tiene al menos un libro     | Luis Fernando Lopez Pardo  |

@@ -9,9 +9,7 @@
 | CelebracionEntity       | Create  | La fecha de la celebración no puede ser anterior a la fecha actual                      | Luis Fernando Lopez Pardo   |
 | CelebracionEntity       | Update  | No se puede cambiar el organizador una vez creada la celebración                        | Luis Fernando Lopez Pardo   |
 | CelebracionEntity       | Delete  | Al eliminar la celebración se deben eliminar/inactivar los mensajes de invitación       | Luis Fernando Lopez Pardo   |
-| CelebracionEntity - MensajesInvitacion (OneToMany)| Delete  | No se pueden dejar mensajes de invitación huérfanos al eliminar la celebración          | Luis Fernando Lopez Pardo   |
-| CelebracionEntity - ListaRegalos (OneToOne) | Create  | Cada celebración puede tener máximo una lista de regalos                                | Luis Fernando Lopez Pardo   |
-| CelebracionEntity - Organizador (ManyToOne) | Create  | No se puede crear una celebración sin organizador                                       | Luis Fernando Lopez Pardo   |
+| CelebracionEntity       | Update  | Una celebracion solo puede tener una lista de regalos asociada       | Luis Fernando Lopez Pardo   |
 | UsuarioEntity<-CelebracionEntity (ManyToMany) | Create  | Un invitado no puede ser el mismo usuario que el organizador                            | Luis Fernando Lopez Pardo   |
 | UsuarioEntity<-CelebracionEntity (ManyToMany)   | Update  | No se pueden duplicar invitados en una misma celebración                                | Luis Fernando Lopez Pardo   |
 ## Reglas de negocio - ListaRegalosEntity

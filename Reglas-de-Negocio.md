@@ -1,7 +1,7 @@
 # Reglas de Negocio
 
 
-## Reglas de negocio - ListaRegalosEntity
+## Reglas de negocio - CelebracionEntity
 
 | Entidad/asociación                        | Método  | Regla                                                                                     | Responsable               |
 |-------------------------------------------|---------|-------------------------------------------------------------------------------------------|---------------------------|

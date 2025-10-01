@@ -43,6 +43,34 @@
 | MensajeInvitacionEntity - Celebracion (ManyToOne) | Create  | Todo mensaje de invitación debe estar asociado a una celebración válida                   | Luis Fernando Lopez Pardo |
 | MensajeInvitacionEntity - Celebracion (ManyToOne) | Delete  | No se pueden dejar mensajes de invitación huérfanos al eliminar la celebración            | Luis Fernando Lopez Pardo |
 
+
+## Reglas de negocio - OcasionEntity
+
+| Entidad/asociación | Método | Regla | Responsable |
+|---------------------|---------|-------|-------------|
+| OcasionEntity | Create | No se puede crear una ocasión sin nombre | [Daniel J Gomez] |
+| OcasionEntity | Update | No se puede actualizar el nombre de la ocasión a un valor vacío o nulo | [Daniel J Gomez] |
+| OcasionEntity | Delete | No se puede eliminar una ocasión que esté asociada a una lista de regalos | [Daniel J Gomez] |
+
+
+## Reglas de negocio - MonedaEntity
+
+| Entidad/asociación | Método | Regla | Responsable |
+|---------------------|---------|-------|-------------|
+| MonedaEntity | Create | No se puede crear una moneda sin código ni símbolo | [Daniel J Gomez] |
+| MonedaEntity | Update | No se pueden actualizar código ni símbolo de la moneda a valores vacíos o nulos | [Daniel J Gomez] |
+| MonedaEntity | Delete | No se puede eliminar una moneda que esté asociada a una lista de regalos | [Daniel J Gomez] |
+
+
+## Reglas de negocio - ComentarioEntity
+
+| Entidad/asociación | Método | Regla | Responsable |
+|---------------------|---------|-------|-------------|
+| ComentarioEntity | Create | Un comentario no puede estar vacío y debe estar asociado a una tienda válida | [Daniel J Gomez] |
+| ComentarioEntity | Update | No se puede actualizar un comentario con texto vacío o calificación inválida (fuera de rango) | [Daniel J Gomez] |
+| ComentarioEntity | Delete | No se pueden eliminar comentarios que estén en uso en reportes de calificación | [Daniel J Gomez] |
+
+
 ## Reglas de negocio - por definir
 
 | Entidad/asociación                          | Método  | Regla                                                                                     | Responsable               |

@@ -99,10 +99,6 @@
 | FiltroRegaloEntity | Update | Se puede modificar el valor, pero no dejarlo vacío. | Sara Sofía Castro |
 | FiltroRegaloEntity | Update | No se puede actualizar un filtro si al hacerlo genera un criterio con el mismo valor que ya existe en la misma lista de regalos (evitar duplicados). | Sara Sofía Castro |
 | FiltroRegaloEntity | Delete | Se puede eliminar un filtro si pertenece a una lista existente. | Sara Sofía Castro |
-| FiltroRegaloEntity ↔ ListaRegalosEntity (ManyToOne) | Create | No se puede crear un filtro si no está asociado a una lista de regalos existente. | Sara Sofía Castro |
-| FiltroRegaloEntity ↔ ListaRegalosEntity (ManyToOne) | Create | No pueden existir filtros duplicados (mismo criterio y valor) dentro de una misma lista de regalos. | Sara Sofía Castro |
-| FiltroRegaloEntity ↔ ListaRegalosEntity (ManyToOne) | Update | Un filtro puede cambiar su valor, pero no puede romper la unicidad dentro de la lista (criterio + valor). | Sara Sofía Castro |
-| FiltroRegaloEntity ↔ ListaRegalosEntity (ManyToOne) | Delete | Al eliminar una lista de regalos, deben eliminarse en cascada todos sus filtros asociados. | Sara Sofía Castro |
 
 ## Reglas de negocio - CatalogoTiendasEntity
 
@@ -114,11 +110,6 @@
 | CatalogoTiendasEntity | Update | No se puede dejar vacía la lista de tiendas si ya tenía elementos. | Sara Sofía Castro |
 | CatalogoTiendasEntity | Delete | No se puede eliminar un catálogo si tiene tiendas asociadas. | Sara Sofía Castro |
 | CatalogoTiendasEntity | Delete | Al eliminar una tienda, debe borrarse también de la lista del catálogo. | Sara Sofía Castro |
-| **CatalogoTiendas ↔ Tienda (OneToMany)** | Create | Una tienda no puede pertenecer a más de un catálogo. | Sara Sofía Castro |
-| CatalogoTiendas ↔ Tienda (OneToMany) | Create | No se puede agregar una tienda duplicada dentro del mismo catálogo. | Sara Sofía Castro |
-| CatalogoTiendas ↔ Tienda (OneToMany) | Update | Se pueden modificar tiendas, pero garantizando nombres únicos. | Sara Sofía Castro |
-| CatalogoTiendas ↔ Tienda (OneToMany) | Delete | No se puede eliminar un catálogo si tiene tiendas asociadas. | Sara Sofía Castro |
-
 
 
 ## Reglas de negocio - por definir

@@ -2,8 +2,7 @@
 
 | Entidad/asociación | Método  | Regla                                                        | Responsable        |
 |---------------------|---------|--------------------------------------------------------------|--------------------|
-| CelebracionEntity         | Create  | No se puede crear una celebracion sin un creador valido
-ref              | Luis Fernando Lopez Pardo   |
+| CelebracionEntity         | Create  |  No se puede crear un libro con un ISBN inválido       | Luis Fernando Lopez Pardo   |
 | CelebracionEntity         | Delete  | No se puede crear un libro con un ISBN inválido              | Luis Fernando Lopez Pardo   |
 | CelebracionEntity         | Update  | No se puede crear un libro con un ISBN inválido              | Luis Fernando Lopez Pardo   |
 | ListaRegalosEntity       | Create  | No se puede eliminar un libro si está prestado               | Luis Fernando Lopez Pardo  |

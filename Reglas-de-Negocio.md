@@ -116,5 +116,41 @@
 | LoanAssociation          | Update  | No se puede actualizar el rol de usuario a “admin” directamente | [Nombre integrante] |
 | LoanAssociation     | Create  | No se puede crear un préstamo si el usuario tiene deudas     | [Nombre integrante] |
 
+# Reglas de Negocio - Juan David Ruiz Wanumen
+
+## EstadoCompraEntity
+
+| Entidad/asociación | Método | Regla | Responsable |
+|---|---|---|---|
+| EstadoCompraEntity | CREATE | No se puede crear un estado de compra sin nombre | Juan David Ruiz Wanumen |
+| EstadoCompraEntity | CREATE | No puede existir más de un estado de compra con el mismo nombre | Juan David Ruiz Wanumen |
+| EstadoCompraEntity | CREATE | El estado "Pendiente" debe crearse automáticamente como estado por defecto | Juan David Ruiz Wanumen |
+| EstadoCompraEntity | UPDATE | No se puede modificar el nombre de un estado de compra si está siendo utilizado por regalos | Juan David Ruiz Wanumen |
+| EstadoCompraEntity | DELETE | No se puede eliminar un estado de compra si está asignado a algún regalo | Juan David Ruiz Wanumen |
+| EstadoCompraEntity | DELETE | No se puede eliminar el estado de compra marcado como por defecto | Juan David Ruiz Wanumen |
+
+## PrioridadRegaloEntity
+
+| Entidad/asociación | Método | Regla | Responsable |
+|---|---|---|---|
+| PrioridadRegaloEntity | CREATE | El nivel de prioridad debe estar entre 1 y 10 (donde 1 es máxima prioridad) | Juan David Ruiz Wanumen |
+| PrioridadRegaloEntity | CREATE | No puede existir más de una prioridad con el mismo nombre | Juan David Ruiz Wanumen |
+| PrioridadRegaloEntity | CREATE | No puede existir más de una prioridad con el mismo nivel | Juan David Ruiz Wanumen |
+| PrioridadRegaloEntity | CREATE | La prioridad "Esencial" debe crearse automáticamente como prioridad por defecto | Juan David Ruiz Wanumen |
+| PrioridadRegaloEntity | UPDATE | No se puede modificar el nivel de una prioridad si está siendo utilizada por regalos | Juan David Ruiz Wanumen |
+| PrioridadRegaloEntity | DELETE | No se puede eliminar una prioridad si está asignada a algún regalo | Juan David Ruiz Wanumen |
+| PrioridadRegaloEntity | DELETE | No se puede eliminar la prioridad marcada como por defecto | Juan David Ruiz Wanumen |
+
+## FotoEntity
+
+| Entidad/asociación | Método | Regla | Responsable |
+|---|---|---|---|
+| FotoEntity | CREATE | La URL de la foto debe ser una dirección válida (http/https) | Juan David Ruiz Wanumen |
+| FotoEntity | CREATE | El tamaño del archivo no puede exceder los 10MB | Juan David Ruiz Wanumen |
+| FotoEntity | CREATE | Solo se permiten formatos de imagen: JPG, PNG, GIF, WEBP | Juan David Ruiz Wanumen |
+| FotoEntity | CREATE | Una foto debe estar asociada a una y solo una entidad (Regalo, ListaRegalos, Tienda o Comentario) | Juan David Ruiz Wanumen |
+| FotoEntity | UPDATE | No se puede cambiar la entidad asociada una vez creada la foto | Juan David Ruiz Wanumen |
+| FotoEntity | DELETE | Al eliminar una foto se debe eliminar el archivo físico del servidor | Juan David Ruiz Wanumen |
+| FotoEntity | UPDATE | Solo puede haber una foto marcada como principal por entidad asociada | Juan David Ruiz Wanumen |
 
 

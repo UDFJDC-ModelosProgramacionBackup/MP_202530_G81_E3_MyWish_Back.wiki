@@ -32,5 +32,5 @@
 
 ## Modelo Consolidado
 
-![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/modelo_consolidado.jpg)
+![alt](https://github.com/UDFJDC-ModelosProgramacion/MP_202530_G81_E3_MyWish_Back/blob/main/pictures/UMLconsolidadoFinal.png)
 

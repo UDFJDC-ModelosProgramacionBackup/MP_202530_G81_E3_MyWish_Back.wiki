@@ -3,8 +3,8 @@
 
 | ID | Nombre | Resumen | Detalla | Revisa |
 |---|---|---|---|---|
-| HU01 | Registro de usuario | Como usuario nuevo quiero registrarme en la plataforma con mi correo, nombre y fecha de nacimiento para poder acceder a las funcionalidades de MyWish | Sofia Castro | Juan Wanumen |
-| HU02 | Inicio de sesión | Como usuario registrado quiero iniciar sesión con mi correo para acceder a mi cuenta y mis listas | Sofia Castro | Luis Lopez |
+| HU01 | Ver perfil de usuario | Como usuario quiero ver y editar mi perfil con mi información personal para mantener mis datos actualizados | Sofia Castro | Juan Wanumen |
+| HU02 | Eliminar regalo | Como usuario creador quiero eliminar un regalo de mi lista para remover artículos que ya no deseo | Sofia Castro | Luis Lopez |
 | HU03 | Crear lista de regalos | Como usuario creador quiero crear una lista de regalos con foto, color, nombre, ocasión, moneda, fecha y descripción para organizar los regalos que deseo recibir | Sofia Castro | Santiago Guada |
 | HU04 | Agregar regalo a lista | Como usuario creador quiero agregar regalos a mi lista con foto, descripción, link de compra, precio, prioridad, estado y tienda sugerida para especificar qué deseo recibir | Juan Wanumen | Sofia Castro |
 | HU05 | Editar lista de regalos | Como usuario creador quiero editar la información de mi lista de regalos para mantenerla actualizada | Juan Wanumen | Daniel Juan |

@@ -9,9 +9,9 @@
 | HU04 | Agregar regalo a lista | Como usuario creador quiero agregar regalos a mi lista con foto, descripción, link de compra, precio, prioridad, estado y tienda sugerida para especificar qué deseo recibir | Integrante 2 | Integrante 1 |
 | HU05 | Editar lista de regalos | Como usuario creador quiero editar la información de mi lista de regalos para mantenerla actualizada | Integrante 2 | Integrante 5 |
 | HU06 | Eliminar lista de regalos | Como usuario creador quiero eliminar una lista de regalos para remover aquellas que ya no necesito | Integrante 2 | Integrante 3 |
-| HU07 | Crear celebración | Como usuario creador quiero crear una celebración con nombre, color, descripción, lugar, fecha y asociarla a una lista de regalos para organizar mi evento | Integrante 3 | Integrante 1 |
-| HU08 | Gestionar invitados | Como usuario creador quiero agregar invitados a mi celebración mediante su correo para que reciban una notificación y puedan ver mi lista de regalos | Integrante 3 | Integrante 4 |
-| HU09 | Ver lista de regalos como invitado | Como usuario invitado quiero visualizar la lista de regalos de una celebración para conocer qué puedo regalar | Integrante 3 | Integrante 2 |
+| HU07 | Crear celebración | Como usuario creador quiero crear una celebración con nombre, color, descripción, lugar, fecha y asociarla a una lista de regalos para organizar mi evento | Luis Lopez | Integrante 1 |
+| HU08 | Gestionar invitados | Como usuario creador quiero agregar invitados a mi celebración mediante su correo para que reciban una notificación y puedan ver mi lista de regalos | Luis Lopez | Integrante 4 |
+| HU09 | Ver lista de regalos como invitado | Como usuario invitado quiero visualizar la lista de regalos de una celebración para conocer qué puedo regalar | Luis Lopez | Integrante 2 |
 | HU10 | Filtrar regalos por estado | Como usuario invitado quiero filtrar los regalos por estado (libre o comprado) para ver cuáles están disponibles | Integrante 4 | Integrante 5 |
 | HU11 | Marcar regalo como comprado | Como usuario invitado quiero marcar un regalo como comprado de manera anónima para que otros invitados sepan que ya fue adquirido | Integrante 4 | Integrante 1 |
 | HU12 | Consultar tiendas asociadas | Como usuario quiero consultar el listado de tiendas asociadas con su información (nombre, ubicaciones, foto, descripción) para conocer dónde comprar los regalos | Integrante 4 | Integrante 2 |

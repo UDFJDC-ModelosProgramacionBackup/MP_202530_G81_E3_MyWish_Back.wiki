@@ -43,3 +43,26 @@
 | **Gestionar invitados** | Como usuario creador quiero agregar invitados a mi celebración mediante su correo para que reciban una notificación y puedan ver mi lista de regalos. |
 | **Criterios de aceptación** | - El usuario puede agregar invitados ingresando su correo electrónico.<br>- Los invitados pueden visualizar la información de la celebración o la lista de regalos.<br>- El usuario puede revisar la lista de invitados agregados. |
 
+
+## HU13
+
+| **Elemento** | **Descripción** |
+|---------------|----------------|
+| **Agregar comentario a tienda** | Como usuario quiero agregar un comentario con texto, calificación en estrellas (1–5) y foto opcional sobre una tienda para compartir mi experiencia. |
+| **Criterios de aceptación** | - El sistema debe permitir al usuario escribir un comentario con un mínimo de 10 caracteres.<br>- Debe poder seleccionar una calificación entre 1 y 5 estrellas.<br>- La carga de una foto debe ser opcional y en formatos JPG o PNG.<br>- Al enviar el comentario, este debe mostrarse en la sección de reseñas de la tienda correspondiente.<br>- Solo los usuarios registrados pueden dejar comentarios. |
+
+
+## HU14
+
+| **Elemento** | **Descripción** |
+|---------------|----------------|
+| **Visualizar mis celebraciones y listas** | Como usuario creador quiero ver un dashboard con todas mis celebraciones y listas de regalos creadas para gestionarlas fácilmente. |
+| **Criterios de aceptación** | - El sistema debe mostrar todas las celebraciones y listas creadas por el usuario en un panel unificado.<br>- Cada celebración debe incluir nombre, fecha, estado y número de regalos asociados.<br>- Cada lista debe mostrar la cantidad de artículos y su estado (activa o eliminada).<br>- El usuario debe poder acceder a los detalles de cada celebración o lista desde el panel.<br>- La interfaz debe actualizarse automáticamente al crear, editar o eliminar una lista o celebración. |
+
+
+## HU15
+
+| **Elemento** | **Descripción** |
+|---------------|----------------|
+| **Marcar regalo como comprado** | Como usuario invitado quiero marcar un regalo como comprado de manera anónima para que otros invitados sepan que ya fue adquirido. |
+| **Criterios de aceptación** | - El usuario debe poder seleccionar un regalo y marcarlo como “comprado”.<br>- El sistema debe actualizar el estado del regalo para todos los usuarios, mostrándolo como no disponible.<br>- La acción debe ser anónima (sin mostrar el nombre del comprador).<br>- Si el usuario intenta volver a marcar el mismo regalo, el sistema debe impedirlo y mostrar un mensaje informativo.<br>- El cambio debe reflejarse inmediatamente en la lista de regalos asociada a la celebración. |

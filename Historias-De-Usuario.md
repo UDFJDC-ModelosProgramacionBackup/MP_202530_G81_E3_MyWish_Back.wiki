@@ -18,3 +18,28 @@
 | HU13 | Agregar comentario a tienda | Como usuario quiero agregar un comentario con texto, calificación en estrellas (1-5) y foto opcional sobre una tienda para compartir mi experiencia | Daniel Juan | Santiago Guada |
 | HU14 | Visualizar mis celebraciones y listas | Como usuario creador quiero ver un dashboard con todas mis celebraciones y listas de regalos creadas para gestionarlas fácilmente | Daniel Juan | Luis Lopez |
 | HU15 | Marcar regalo como comprado | Como usuario invitado quiero marcar un regalo como comprado de manera anónima para que otros invitados sepan que ya fue adquirido |  Daniel Juan | Sofia Castro |
+##
+## Detalles de Historias de Usuario
+## HU06
+
+| **Elemento** | **Descripción** |
+|---------------|-----------------|
+| **Eliminar lista de regalos** | Como usuario creador quiero eliminar una lista de regalos para remover aquellas que ya no necesito. |
+| **Criterios de aceptación** | - El usuario puede seleccionar una lista de regalos y eliminarla.<br>- El sistema elimina la lista de manera visible para el usuario.<br>- Se muestra un mensaje o señal que confirme la eliminación. |
+
+
+## HU07
+
+| **Elemento** | **Descripción** |
+|---------------|-----------------|
+| **Crear celebración** | Como usuario creador quiero crear una celebración con nombre, color, descripción, lugar, fecha y asociarla a una lista de regalos para organizar mi evento. |
+| **Criterios de aceptación** | - El usuario puede registrar una celebración con los datos básicos.<br>- Se puede asociar la celebración a una lista de regalos existente.<br>- El sistema muestra la celebración creada en la interfaz. |
+
+
+## HU08
+
+| **Elemento** | **Descripción** |
+|---------------|-----------------|
+| **Gestionar invitados** | Como usuario creador quiero agregar invitados a mi celebración mediante su correo para que reciban una notificación y puedan ver mi lista de regalos. |
+| **Criterios de aceptación** | - El usuario puede agregar invitados ingresando su correo electrónico.<br>- Los invitados pueden visualizar la información de la celebración o la lista de regalos.<br>- El usuario puede revisar la lista de invitados agregados. |
+

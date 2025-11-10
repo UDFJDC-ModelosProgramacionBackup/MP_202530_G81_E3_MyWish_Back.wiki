@@ -29,6 +29,7 @@ Elemento | Descripción
 -- | --
 Ver perfil de usuario | Como usuario quiero ver y editar mi perfil con mi información personal para mantener mis datos actualizados.
 Criterios de aceptación | - El usuario puede acceder a su perfil desde el menú principal.<br>- Se muestra la información personal registrada (nombre, correo, fecha de nacimiento, etc.).<br>- El usuario puede editar los campos de información personal.<br>- Los cambios se guardan correctamente y se muestra un mensaje de confirmación.<br>- El usuario puede cancelar sin aplicar cambios.
+|Mockup| <img width="545" height="390" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/registroUsuariio.png" />|
 
 <h2>HU02</h2>
 

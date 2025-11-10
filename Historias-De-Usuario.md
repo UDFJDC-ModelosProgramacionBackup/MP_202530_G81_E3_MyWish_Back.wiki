@@ -20,6 +20,34 @@
 | HU15 | Marcar regalo como comprado | Como usuario invitado quiero marcar un regalo como comprado de manera anónima para que otros invitados sepan que ya fue adquirido |  Daniel Juan | Sofia Castro |
 ##
 ## Detalles de Historias de Usuario
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2>HU01</h2>
+
+Elemento | Descripción
+-- | --
+Ver perfil de usuario | Como usuario quiero ver y editar mi perfil con mi información personal para mantener mis datos actualizados.
+Criterios de aceptación | - El usuario puede acceder a su perfil desde el menú principal.<br>- Se muestra la información personal registrada (nombre, correo, fecha de nacimiento, etc.).<br>- El usuario puede editar los campos de información personal.<br>- Los cambios se guardan correctamente y se muestra un mensaje de confirmación.<br>- El usuario puede cancelar sin aplicar cambios.
+
+<h2>HU02</h2>
+
+Elemento | Descripción
+-- | --
+Eliminar regalo | Como usuario creador quiero eliminar un regalo de mi lista para remover artículos que ya no deseo.
+Criterios de aceptación | - El usuario puede seleccionar un regalo y elegir la opción “Eliminar”.<br>- El sistema solicita confirmación antes de eliminar el regalo.<br>- Una vez eliminado, el regalo desaparece de la lista.<br>- Se muestra un mensaje confirmando la eliminación exitosa.<br>- No se permite eliminar regalos de listas compartidas por otros usuarios.
+
+<h2>HU03</h2>
+
+Elemento | Descripción
+-- | --
+Crear lista de regalos | Como usuario creador quiero crear una lista de regalos con foto, color, nombre, ocasión, moneda, fecha y descripción para organizar los regalos que deseo recibir.
+Criterios de aceptación | - El usuario puede ingresar todos los campos requeridos: nombre, ocasión, fecha, descripción y moneda.<br>- Se puede subir una foto y elegir un color representativo.<br>- Todos los campos obligatorios deben completarse para crear la lista.<br>- Al guardar, la lista aparece en el panel principal del usuario.<br>- Se muestra un mensaje confirmando la creación exitosa.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h2>HU04</h2>

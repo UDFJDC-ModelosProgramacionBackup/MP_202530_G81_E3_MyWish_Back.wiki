@@ -99,6 +99,7 @@ Criterios de aceptación | - El usuario puede modificar el nombre y descripción
 |---------------|----------------|
 | **Visualizar mis celebraciones y listas** | Como usuario creador quiero ver un dashboard con todas mis celebraciones y listas de regalos creadas para gestionarlas fácilmente. |
 | **Criterios de aceptación** | - Se muestran las celebraciones creadas con su nombre y fecha.<br>- Se muestran las listas con el número de regalos.<br>- El usuario puede abrir una celebración o lista para ver sus detalles. |
+| Mockup | <img width="1613" height="1005" alt="image" src="https://github.com/user-attachments/assets/9613bdf4-be96-4f4c-ba1b-a716e6491910" /> |
 
 
 ## HU15

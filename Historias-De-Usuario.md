@@ -45,6 +45,7 @@ Elemento | Descripción
 -- | --
 Crear lista de regalos | Como usuario creador quiero crear una lista de regalos con foto, color, nombre, ocasión, moneda, fecha y descripción para organizar los regalos que deseo recibir.
 Criterios de aceptación | - El usuario puede ingresar todos los campos requeridos: nombre, ocasión, fecha, descripción y moneda.<br>- Se puede subir una foto y elegir un color representativo.<br>- Todos los campos obligatorios deben completarse para crear la lista.<br>- Al guardar, la lista aparece en el panel principal del usuario.<br>- Se muestra un mensaje confirmando la creación exitosa.
+|Mockup| <img width="545" height="390" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/crearLista.png" /> <img width="545" height="339" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/editarLista.png" />|
 
 </body></html><!--EndFragment-->
 </body>

@@ -29,8 +29,6 @@ Elemento | Descripción
 -- | --
 Ver perfil de usuario | Como usuario quiero ver y editar mi perfil con mi información personal para mantener mis datos actualizados.
 Criterios de aceptación | - El usuario puede acceder a su perfil desde el menú principal.<br>- Se muestra la información personal registrada (nombre, correo, fecha de nacimiento, etc.).<br>- El usuario puede editar los campos de información personal.<br>- Los cambios se guardan correctamente y se muestra un mensaje de confirmación.<br>- El usuario puede cancelar sin aplicar cambios.
-|Mockup| <img width="545" height="390" alt="image" src="https://github.com/user-attachments/assets/346281f8-b1c7-4b93-84cb-ceda1547b06a" /> <img width="545" height="339" alt="image" src="https://github.com/user-attachments/assets/d89d360d-3c48-47cc-a40f-0f2e3e17e59a" />|
-
 
 <h2>HU02</h2>
 
@@ -38,8 +36,6 @@ Elemento | Descripción
 -- | --
 Eliminar regalo | Como usuario creador quiero eliminar un regalo de mi lista para remover artículos que ya no deseo.
 Criterios de aceptación | - El usuario puede seleccionar un regalo y elegir la opción “Eliminar”.<br>- El sistema solicita confirmación antes de eliminar el regalo.<br>- Una vez eliminado, el regalo desaparece de la lista.<br>- Se muestra un mensaje confirmando la eliminación exitosa.<br>- No se permite eliminar regalos de listas compartidas por otros usuarios.
-|Mockup| <img width="545" height="390" alt="image" src="https://github.com/user-attachments/assets/346281f8-b1c7-4b93-84cb-ceda1547b06a" /> <img width="545" height="339" alt="image" src="" />|
-
 
 <h2>HU03</h2>
 
@@ -140,3 +136,4 @@ Criterios de aceptación | - El usuario puede modificar el nombre y descripción
 |---------------|----------------|
 | **Marcar regalo como comprado** | Como usuario invitado quiero marcar un regalo como comprado de manera anónima para que otros invitados sepan que ya fue adquirido. |
 | **Criterios de aceptación** | - El usuario puede seleccionar un regalo y marcarlo como comprado.<br>- El estado del regalo cambia a “Comprado”.<br>- Los demás invitados pueden ver el cambio. |
+| Mockup | <img width="303" height="448" alt="image" src="https://github.com/user-attachments/assets/b3aae561-ab67-4c3a-81f8-0e1cf8d6904d" /> |

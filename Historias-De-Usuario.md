@@ -59,6 +59,7 @@ Elemento | Descripción
 -- | --
 Agregar regalo a lista | Como usuario creador quiero agregar regalos a mi lista con foto, descripción, link de compra, precio, prioridad, estado y tienda sugerida para especificar qué deseo recibir.
 Criterios de aceptación | - El usuario puede agregar un regalo con descripción, precio y prioridad.<br>- Se puede subir una foto del regalo.<br>- El regalo aparece en la lista después de guardarlo.<br>- Se puede incluir un link de compra opcional.<br>- El estado inicial del regalo es "Disponible".
+Mockup | <img width="545" height="390" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/crearLista.png" />
 
 </body></html><!--EndFragment-->
 </body>
@@ -73,7 +74,7 @@ Elemento | Descripción
 -- | --
 Editar lista de regalos | Como usuario creador quiero editar la información de mi lista de regalos para mantenerla actualizada.
 Criterios de aceptación | - El usuario puede modificar el nombre y descripción de la lista.<br>- Se pueden cambiar la fecha y la foto.<br>- Los cambios se guardan correctamente.<br>- Se muestra un mensaje de confirmación al guardar.<br>- El usuario puede cancelar sin guardar cambios.
-Mockup | <img width="545" height="390" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/crearLista.png" /> <img width="545" height="339" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/editarLista.png" />
+Mockup | <img width="545" height="339" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/editarLista.png" />
 
 </body></html><!--EndFragment-->
 </body>

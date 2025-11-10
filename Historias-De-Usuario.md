@@ -77,7 +77,6 @@ Criterios de aceptación | - El usuario puede modificar el nombre y descripción
 </body></html><!--EndFragment-->
 </body>
 </html>
-Mockup| <img width="545" height="390" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/crearLista.png" /> <img width="545" height="339" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/editarLista.png" />|
 
 ## HU06
 

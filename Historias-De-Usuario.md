@@ -88,7 +88,7 @@ Criterios de aceptación | - El usuario puede modificar el nombre y descripción
 |---------------|----------------|
 | **Agregar comentario a tienda** | Como usuario quiero agregar un comentario con texto, calificación en estrellas (1–5) y foto opcional sobre una tienda para compartir mi experiencia. |
 | **Criterios de aceptación** | - El usuario puede escribir un comentario y elegir una calificación (1–5).<br>- Puede agregar una foto opcional.<br>- Al enviar el comentario, este se muestra en la lista de reseñas. |
-| Mockup | <img width="938" height="904" alt="image" src="https://github.com/user-attachments/assets/6e709b56-1b6f-4c68-a8b8-0b65c2af468b" /> |
+| Mockup | <img width="545" height="904" alt="image" src="https://github.com/user-attachments/assets/6e709b56-1b6f-4c68-a8b8-0b65c2af468b" /> |
 
 
 
@@ -99,7 +99,7 @@ Criterios de aceptación | - El usuario puede modificar el nombre y descripción
 |---------------|----------------|
 | **Visualizar mis celebraciones y listas** | Como usuario creador quiero ver un dashboard con todas mis celebraciones y listas de regalos creadas para gestionarlas fácilmente. |
 | **Criterios de aceptación** | - Se muestran las celebraciones creadas con su nombre y fecha.<br>- Se muestran las listas con el número de regalos.<br>- El usuario puede abrir una celebración o lista para ver sus detalles. |
-| Mockup | <img width="1613" height="1005" alt="image" src="https://github.com/user-attachments/assets/9613bdf4-be96-4f4c-ba1b-a716e6491910" /> |
+| Mockup | <img width="545" height="1005" alt="image" src="https://github.com/user-attachments/assets/9613bdf4-be96-4f4c-ba1b-a716e6491910" /> |
 
 
 ## HU15

@@ -33,6 +33,20 @@ Criterios de aceptación | - El usuario puede agregar un regalo con descripción
 </body>
 </html>
 
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2>HU05</h2>
+
+Elemento | Descripción
+-- | --
+Editar lista de regalos | Como usuario creador quiero editar la información de mi lista de regalos para mantenerla actualizada.
+Criterios de aceptación | - El usuario puede modificar el nombre y descripción de la lista.<br>- Se pueden cambiar la fecha y la foto.<br>- Los cambios se guardan correctamente.<br>- Se muestra un mensaje de confirmación al guardar.<br>- El usuario puede cancelar sin guardar cambios.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 ## HU06
 
 | **Elemento** | **Descripción** |

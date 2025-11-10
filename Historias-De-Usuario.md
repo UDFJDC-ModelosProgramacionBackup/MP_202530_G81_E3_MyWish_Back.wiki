@@ -59,8 +59,9 @@ Criterios de aceptación | - El usuario puede modificar el nombre y descripción
 
 | **Elemento** | **Descripción** |
 |---------------|-----------------|
-| **Crear celebración** | Como usuario creador quiero crear una celebración con nombre, color, descripción, lugar, fecha y asociarla a una lista de regalos para organizar mi evento. |
+| **Crear celebración** | Como usuario creador quiero crear una celebración con nombre, color, descripción, lugar, fecha y poder asociarla a una lista de regalos para organizar mi evento. |
 | **Criterios de aceptación** | - El usuario puede registrar una celebración con los datos básicos.<br>- Se puede asociar la celebración a una lista de regalos existente.<br>- El sistema muestra la celebración creada en la interfaz. |
+|Mockup| <img width="545" height="390" alt="image" src="https://github.com/user-attachments/assets/346281f8-b1c7-4b93-84cb-ceda1547b06a" /> <img width="545" height="339" alt="image" src="https://github.com/user-attachments/assets/d89d360d-3c48-47cc-a40f-0f2e3e17e59a" />|
 
 
 ## HU08
@@ -69,6 +70,16 @@ Criterios de aceptación | - El usuario puede modificar el nombre y descripción
 |---------------|-----------------|
 | **Gestionar invitados** | Como usuario creador quiero agregar invitados a mi celebración mediante su correo para que reciban una notificación y puedan ver mi lista de regalos. |
 | **Criterios de aceptación** | - El usuario puede agregar invitados ingresando su correo electrónico.<br>- Los invitados pueden visualizar la información de la celebración o la lista de regalos.<br>- El usuario puede revisar la lista de invitados agregados. |
+|Mockup| <img width="545" height="339" alt="image" src="https://github.com/user-attachments/assets/31ae9d67-cdac-4c1e-9e5f-5cf6d9d63cd7" />|
+
+## HU09
+
+| **Elemento** | **Descripción** |
+|---------------|-----------------|
+| **Ver lista de regalos como invitado** | Como usuario invitado quiero visualizar la lista de regalos de una celebración para conocer qué puedo regalar. |
+| **Criterios de aceptación** | - La lista muestra los regalos disponibles con su nombre, imagen y estado (disponible o ya reservado).<br>- El invitado puede navegar por la lista y consultar los detalles de cada regalo.<br>- El sistema debe mostrar la información de forma clara y ordenada. |
+| Mockup | <img width="545" height="420" alt="image" src="https://github.com/user-attachments/assets/25bff662-e887-4588-99df-1796244310bd" /> |
+
 
 
 ## HU13

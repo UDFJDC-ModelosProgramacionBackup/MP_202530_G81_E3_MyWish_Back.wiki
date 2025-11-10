@@ -20,6 +20,21 @@
 | HU15 | Marcar regalo como comprado | Como usuario invitado quiero marcar un regalo como comprado de manera anónima para que otros invitados sepan que ya fue adquirido |  Daniel Juan | Sofia Castro |
 ##
 ## Detalles de Historias de Usuario
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2>HU04</h2>
+
+Elemento | Descripción
+-- | --
+Agregar regalo a lista | Como usuario creador quiero agregar regalos a mi lista con foto, descripción, link de compra, precio, prioridad, estado y tienda sugerida para especificar qué deseo recibir.
+Criterios de aceptación | - El usuario puede agregar un regalo con descripción, precio y prioridad.<br>- Se puede subir una foto del regalo.<br>- El regalo aparece en la lista después de guardarlo.<br>- Se puede incluir un link de compra opcional.<br>- El estado inicial del regalo es "Disponible".
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+
 ## HU06
 
 | **Elemento** | **Descripción** |

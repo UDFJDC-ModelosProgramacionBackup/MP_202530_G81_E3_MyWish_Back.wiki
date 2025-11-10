@@ -34,7 +34,6 @@ Criterios de aceptación | - El usuario puede agregar un regalo con descripción
 </body>
 </html>
 
-
 ## HU06
 
 | **Elemento** | **Descripción** |

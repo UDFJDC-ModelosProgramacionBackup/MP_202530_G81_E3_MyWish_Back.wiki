@@ -80,12 +80,19 @@ Mockup | <img width="545" height="339" alt="image" src="https://github.com/SS14c
 </body>
 </html>
 
-## HU06
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2>HU06</h2>
 
-| **Elemento** | **Descripción** |
-|---------------|-----------------|
-| **Eliminar lista de regalos** | Como usuario creador quiero eliminar una lista de regalos para remover aquellas que ya no necesito. |
-| **Criterios de aceptación** | - El usuario puede seleccionar una lista de regalos y eliminarla.<br>- El sistema elimina la lista de manera visible para el usuario.<br>- Se muestra un mensaje o señal que confirme la eliminación. |
+Elemento | Descripción
+-- | --
+Eliminar lista de regalos | Como usuario creador quiero eliminar una lista de regalos para remover aquellas que ya no necesito.
+Criterios de aceptación | - El usuario puede seleccionar una lista de regalos y eliminarla.<br>- El sistema elimina la lista de manera visible para el usuario.<br>- Se muestra un mensaje o señal que confirme la eliminación.
+Mockup | <img width="545" height="339" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/editarLista.png" />
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 ## HU07

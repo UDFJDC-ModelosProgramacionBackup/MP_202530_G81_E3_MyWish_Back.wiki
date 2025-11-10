@@ -37,7 +37,7 @@ Elemento | Descripción
 -- | --
 Eliminar regalo | Como usuario creador quiero eliminar un regalo de mi lista para remover artículos que ya no deseo.
 Criterios de aceptación | - El usuario puede seleccionar un regalo y elegir la opción “Eliminar”.<br>- El sistema solicita confirmación antes de eliminar el regalo.<br>- Una vez eliminado, el regalo desaparece de la lista.<br>- Se muestra un mensaje confirmando la eliminación exitosa.<br>- No se permite eliminar regalos de listas compartidas por otros usuarios.
-|Mockup| <img width="545" height="390" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/crearLista.png" /> <img width="545" height="339" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/editarLista.png" />|
+|Mockup| <img width="545" height="339" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/editarLista.png" />|
 
 <h2>HU03</h2>
 

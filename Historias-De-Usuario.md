@@ -72,11 +72,12 @@ Criterios de aceptación | - El usuario puede agregar un regalo con descripción
 Elemento | Descripción
 -- | --
 Editar lista de regalos | Como usuario creador quiero editar la información de mi lista de regalos para mantenerla actualizada.
-Criterios de aceptación | - El usuario puede modificar el nombre y descripción de la lista.<br>- Se pueden cambiar la fecha y la foto.<br>- Los cambios se guardan correctamente.<br>- Se muestra un mensaje de confirmación al guardar.<br>- El usuario puede cancelar sin guardar cambios.|Mockup| <img width="545" height="390" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/crearLista.png" /> <img width="545" height="339" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/editarLista.png" />|
+Criterios de aceptación | - El usuario puede modificar el nombre y descripción de la lista.<br>- Se pueden cambiar la fecha y la foto.<br>- Los cambios se guardan correctamente.<br>- Se muestra un mensaje de confirmación al guardar.<br>- El usuario puede cancelar sin guardar cambios.|
 
 </body></html><!--EndFragment-->
 </body>
 </html>
+Mockup| <img width="545" height="390" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/crearLista.png" /> <img width="545" height="339" alt="image" src="https://github.com/SS14cq/FotosMyWish/blob/main/editarLista.png" />|
 
 ## HU06
 

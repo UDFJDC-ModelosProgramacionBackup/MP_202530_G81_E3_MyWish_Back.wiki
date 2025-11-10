@@ -88,7 +88,7 @@ Criterios de aceptación | - El usuario puede modificar el nombre y descripción
 |---------------|----------------|
 | **Agregar comentario a tienda** | Como usuario quiero agregar un comentario con texto, calificación en estrellas (1–5) y foto opcional sobre una tienda para compartir mi experiencia. |
 | **Criterios de aceptación** | - El usuario puede escribir un comentario y elegir una calificación (1–5).<br>- Puede agregar una foto opcional.<br>- Al enviar el comentario, este se muestra en la lista de reseñas. |
-| Mockup | [diseño_my_wish_1[1].pdf](https://github.com/user-attachments/files/23444666/diseno_my_wish_1.1.pdf) |
+| Mockup | <img width="938" height="904" alt="image" src="https://github.com/user-attachments/assets/6e709b56-1b6f-4c68-a8b8-0b65c2af468b" /> |
 
 
 

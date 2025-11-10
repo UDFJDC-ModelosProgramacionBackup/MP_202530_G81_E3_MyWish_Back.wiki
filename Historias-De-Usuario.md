@@ -22,8 +22,7 @@
 ## Detalles de Historias de Usuario
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Es porque necesitas más separación entre las dos historias. Te las paso con mejor formato:</p>
-<h2>HU04</h2>
+<!--StartFragment--><html><head></head><body><h2>HU04</h2>
 
 Elemento | Descripción
 -- | --
